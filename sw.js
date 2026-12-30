@@ -7,7 +7,7 @@
    server Apps Script, termasuk saat offline-sync berjalan di dalamnya.
    ========================================================================== */
 
-const CACHE_NAME = 'absensi-shell-v1';
+const CACHE_NAME = 'absensi-shell-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
